@@ -288,7 +288,7 @@ strong{color:#1A1A1A}
     <p data-ko="하이록스 훈련 후 화이트보드나 타이머 화면을 사진으로 찍으면, Fitter AI가 <strong>AI OCR 기술</strong>로 WOD 내용과 기록을 자동 인식합니다. 종목명, 시간, 라운드 수를 일일이 타이핑할 필요가 없습니다. 이것은 다른 <strong>하이록스앱</strong>에서는 찾기 어려운 핵심 기능입니다." data-en="After Hyrox training, just photograph the whiteboard or timer screen and Fitter AI uses <strong>AI OCR technology</strong> to auto-recognize WOD content and scores. No need to manually type event names, times, or rounds. This is a core feature hard to find in other <strong>Hyrox apps</strong>.">하이록스 훈련 후 화이트보드나 타이머 화면을 사진으로 찍으면, Fitter AI가 <strong>AI OCR 기술</strong>로 WOD 내용과 기록을 자동 인식합니다. 종목명, 시간, 라운드 수를 일일이 타이핑할 필요가 없습니다. 이것은 다른 <strong>하이록스앱</strong>에서는 찾기 어려운 핵심 기능입니다.</p>
 
     <div class="tip-box">
-      <p data-ko="하이록스 시뮬레이션 결과를 화이트보드에 적어놓고 사진 한 장 찍으면 끝! 종목별 시간이 자동으로 분리 기록됩니다." data-en="Just write your Hyrox simulation results on the whiteboard and snap a photo! Event times are automatically separated and recorded.">하이록스 시뮬레이션 결과를 화이트보드에 적어놓고 사진 한 장 찍으면 끝! 종목별 시간이 자동으로 분리 기록됩니다.</p>
+      <p data-ko="하이록스 시뮬레이션 결과를 화이트보드에 적어놓고 사진 한 장 찍으면 끝! 화이트보드에 적어둔 종목별 시간까지 사진 속 내용 그대로 함께 저장됩니다." data-en="Just write your Hyrox simulation results on the whiteboard and snap a photo! The event times you wrote down are saved along with the workout, exactly as on the board.">하이록스 시뮬레이션 결과를 화이트보드에 적어놓고 사진 한 장 찍으면 끝! 화이트보드에 적어둔 종목별 시간까지 사진 속 내용 그대로 함께 저장됩니다.</p>
     </div>
 
     <h3 data-ko="For Time 기록 완벽 지원" data-en="Perfect For Time Recording Support">For Time 기록 완벽 지원</h3>
@@ -386,5 +386,6 @@ if(lang==='en')applyLang('en');
 function toggleLang(){lang=lang==='ko'?'en':'ko';localStorage.setItem('lang',lang);applyLang(lang)}
 function applyLang(l){document.querySelectorAll('[data-ko]').forEach(el=>{const t=el.getAttribute('data-'+l);if(t)el.innerHTML=t});document.querySelector('.lang-btn').textContent=l==='ko'?'EN':'한국어';document.documentElement.lang=l}
 </script>
+<script src="../attribution.js"></script>
 </body>
 </html>

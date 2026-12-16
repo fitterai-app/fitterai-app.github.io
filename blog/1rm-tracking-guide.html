@@ -68,7 +68,7 @@
     {
       "@type": "Question",
       "name": "부상이 걱정되는데 1RM을 꼭 테스트해야 하나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "직접 테스트할 필요는 없습니다. 3RM 또는 5RM 기록에 Epley 공식(1RM ≈ 무게 × (1 + 반복수/30))을 적용하면 안전하게 추정 가능합니다. Fitter AI에서는 여러 회수의 기록을 입력하면 Estimated 1RM을 자동 계산해줍니다." }
+      "acceptedAnswer": { "@type": "Answer", "text": "직접 테스트할 필요는 없습니다. 3RM 또는 5RM 기록에 Epley 공식(1RM ≈ 무게 × (1 + 반복수/30))을 적용하면 안전하게 추정 가능합니다. 이렇게 구한 추정치를 Fitter AI에 1RM으로 입력하면 퍼센트 환산표를 바로 쓸 수 있습니다." }
     },
     {
       "@type": "Question",
@@ -225,7 +225,7 @@ tr:hover td{background:#FAFBFC}
       <p data-ko="📐 <strong>Epley 공식</strong>: 추정 1RM = 무게 × (1 + 반복수 ÷ 30)" data-en="📐 <strong>Epley Formula</strong>: Estimated 1RM = Weight × (1 + Reps ÷ 30)">📐 <strong>Epley 공식</strong>: 추정 1RM = 무게 × (1 + 반복수 ÷ 30)</p>
     </div>
     <p data-ko="예를 들어 Back Squat 90kg으로 5회를 성공했다면: 90 × (1 + 5/30) = 90 × 1.167 ≈ <strong>105kg</strong>이 추정 1RM입니다. 이 공식은 <strong>5회 이하</strong>의 기록일 때 가장 정확합니다. 10회 이상의 고반복 기록에서는 오차가 커집니다." data-en="For example, if you Back Squat 90kg for 5 reps: 90 × (1 + 5/30) = 90 × 1.167 ≈ <strong>105kg</strong> estimated 1RM. This formula is most accurate for <strong>5 reps or fewer</strong>. Accuracy drops significantly with 10+ rep sets.">예를 들어 Back Squat 90kg으로 5회를 성공했다면: 90 × (1 + 5/30) = 90 × 1.167 ≈ <strong>105kg</strong>이 추정 1RM입니다. 이 공식은 <strong>5회 이하</strong>의 기록일 때 가장 정확합니다. 10회 이상의 고반복 기록에서는 오차가 커집니다.</p>
-    <p data-ko="Fitter AI에서는 여러 횟수의 기록을 입력하면 Epley 공식 기반 Estimated 1RM을 자동으로 계산하여 보여줍니다. 직접 테스트 없이도 퍼센트 환산표를 활용하는 출발점을 만들 수 있습니다." data-en="In Fitter AI, entering records at various rep counts automatically calculates an Epley-based Estimated 1RM. This gives you a starting point for percentage-based training even without a formal 1RM test.">Fitter AI에서는 여러 횟수의 기록을 입력하면 Epley 공식 기반 Estimated 1RM을 자동으로 계산하여 보여줍니다. 직접 테스트 없이도 퍼센트 환산표를 활용하는 출발점을 만들 수 있습니다.</p>
+    <p data-ko="Epley 공식으로 구한 추정치를 Fitter AI에 1RM으로 입력하면, 직접 테스트 없이도 퍼센트 환산표를 활용하는 출발점을 만들 수 있습니다." data-en="Enter your Epley estimate as your 1RM in Fitter AI to get a starting point for percentage-based training, even without a formal 1RM test.">Epley 공식으로 구한 추정치를 Fitter AI에 1RM으로 입력하면, 직접 테스트 없이도 퍼센트 환산표를 활용하는 출발점을 만들 수 있습니다.</p>
 
     <h2 data-ko="종목별 1RM 수준 가이드 (참고용)" data-en="1RM Level Guide by Lift (Reference)">종목별 1RM 수준 가이드 (참고용)</h2>
     <p data-ko="아래 표는 크로스핏에서 자주 사용하는 종목의 대략적인 수준 구분입니다. 체중·경력·훈련 방식에 따라 큰 편차가 있으니 <strong>참고 기준으로만</strong> 활용하세요." data-en="The table below shows rough strength levels for common CrossFit lifts. <strong>Use only as a reference</strong> — actual levels vary significantly by bodyweight, experience, and training style.">아래 표는 크로스핏에서 자주 사용하는 종목의 대략적인 수준 구분입니다. 체중·경력·훈련 방식에 따라 큰 편차가 있으니 <strong>참고 기준으로만</strong> 활용하세요.</p>
@@ -303,5 +303,6 @@ if(lang==='en')applyLang('en');
 function toggleLang(){lang=lang==='ko'?'en':'ko';localStorage.setItem('lang',lang);applyLang(lang)}
 function applyLang(l){document.querySelectorAll('[data-ko]').forEach(el=>{const t=el.getAttribute('data-'+l);if(t)el.innerHTML=t});document.querySelector('.lang-btn').textContent=l==='ko'?'EN':'한국어';document.documentElement.lang=l}
 </script>
+<script src="../attribution.js"></script>
 </body>
 </html>

@@ -284,5 +284,6 @@ if(lang==='en')applyLang('en');
 function toggleLang(){lang=lang==='ko'?'en':'ko';localStorage.setItem('lang',lang);applyLang(lang)}
 function applyLang(l){document.querySelectorAll('[data-ko]').forEach(el=>{const t=el.getAttribute('data-'+l);if(t)el.innerHTML=t});document.querySelector('.lang-btn').textContent=l==='ko'?'EN':'한국어';document.documentElement.lang=l}
 </script>
+<script src="../attribution.js"></script>
 </body>
 </html>
