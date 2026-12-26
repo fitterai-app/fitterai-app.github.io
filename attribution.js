@@ -8,7 +8,7 @@
  *   (GSC는 네이버 유입을 못 보므로 Android 설치 리퍼러로라도 검색엔진별 설치를 나눠 본다)
  */
 (function () {
-  var PT = ''; // App Store Connect provider token (Analytics > Campaigns 링크의 pt 값). 비어 있으면 iOS 태그 생략
+  var PT = '128485963'; // App Store Connect provider token (Analytics > Campaigns 링크의 pt 값). 비어 있으면 iOS 태그 생략
   var KEY = 'fa_src';
 
   function clean(v) {
